@@ -7,3 +7,4 @@
 * [叙事大纲2.0 施工中](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%8F%99%E4%BA%8B%E5%A4%A7%E7%BA%B22.0)<br/>
 
 **剧本**
+* [新手教程1.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E6%96%B0%E6%89%8B%E6%95%99%E7%A8%8B)<br/>
