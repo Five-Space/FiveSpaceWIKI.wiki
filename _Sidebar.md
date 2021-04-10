@@ -8,4 +8,4 @@
 * [叙事大纲3.0]()<br/>
 
 **剧本**
-* [新手教程2.0]()<br/>
+* [新手教程2.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A02.0)<br/>
