@@ -8,4 +8,5 @@
 * [叙事大纲3.0]()<br/>
 
 **剧本**
-* [新手教程2.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A02.0)<br/>
+* [第一章 萤火/夜照 2.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A02.0)<br/>
+* [第二章 黑光 1.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E9%BB%91%E5%85%89-1.0)<br/>
