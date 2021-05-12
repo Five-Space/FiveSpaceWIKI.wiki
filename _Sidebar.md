@@ -8,5 +8,5 @@
 * [叙事大纲（5月8日更新）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%8F%99%E4%BA%8B%E5%A4%A7%E7%BA%B2-0508)<br/>
 
 **剧本**
-* [第一章 萤火（5月8日更新）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A0-%E8%90%A4%E7%81%AB-0508)<br/>
-* [第二章 黑光 1.0](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E9%BB%91%E5%85%89-1.0)<br/>
+* [第一章 萤火（5月12日更新至第7关）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%BA%8F%E7%AB%A0-%E8%90%A4%E7%81%AB-0512)<br/>
+* [第一章 萤火 英文版（5月12日更新至第7关）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%BA%8F%E7%AB%A0-%E8%90%A4%E7%81%AB-0512)<br/>
