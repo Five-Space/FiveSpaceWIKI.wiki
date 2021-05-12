@@ -9,4 +9,4 @@
 
 **剧本**
 * [第一章 萤火（5月12日更新至第7关）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%BA%8F%E7%AB%A0-%E8%90%A4%E7%81%AB-0512)<br/>
-* [第一章 萤火 英文版（5月12日更新至第7关）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%BA%8F%E7%AB%A0-%E8%90%A4%E7%81%AB-0512)<br/>
+* [第一章 萤火 英文版（5月12日更新至第7关）](https://github.com/Five-Space/FiveSpaceWIKI/wiki/%E5%BA%8F%E7%AB%A0-%E8%90%A4%E7%81%AB-%E8%8B%B1%E6%96%87%E7%89%88-0512)<br/>
